@@ -63,7 +63,7 @@ The parameter to the `@http.*` decorator is the name of a link in the class. The
                   │               │                                 │
                   │               │                                 │
          ┌────────▼──────┐    ┌───▼───────────┐    ┌────────────────┴───┬───────────────┬──────────┐
-         │ChrisBaseClient│    │_AdminApiClient│    │                    │               │          │
+         │BaseChrisClient│    │_AdminApiClient│    │                    │               │          │
          └──┬──────────┬─┘    └───────────────┘    │                    │               │          │
             │          │                       ┌───▼────────┐  ┌────────▼─────────┐ ┌───▼────┐   ┌─▼─┐
             │          │                       │PublicPlugin│  │PluginInstanceData│ │FeedData│   │...│
