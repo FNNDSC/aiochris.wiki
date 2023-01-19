@@ -1,5 +1,4 @@
-Suggested reading: xref:Design[Design]
-
+Suggested reading: https://github.com/FNNDSC/aiochris/wiki/Design[Design]
 
 1. Ask: is the resource public, or is it only visible to logged-in users?
 2. Define a class in `chris.models` for the deserialization of the data.
