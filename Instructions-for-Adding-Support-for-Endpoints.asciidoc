@@ -1,0 +1,17 @@
+Suggested reading: xref:Design[Design]
+
+
+1. Ask: is the resource public, or is it only visible to logged-in users?
+2. Define a class in `chris.models` for the deserialization of the data.
+  - the class should be decorated with `@serde.deserialize` and `@dataclasses.dataclass(frozen=True)`
+  - if the data has links, the class should inherit from `chris.link.linked.LinkedModel`
+  - if the data is public, put it in `chris.models.public`
+  - if the data's functionality requires login, put it in `chris.models.logged_in`
+  - if it is useful to define a superclass with only fields and no methods, put the superclass in `chris.models.data`
+3. Add a method stub to the client(s) in `chris.client` decorated by one of `@http.get`, `@http.post`, or `@http.search` which returns your model's class.
+4. Optionally, add methods to your model's class decorated by:
+  - `@http.get`: get another resource from link
+  - `@http.post`: create another resource from link
+  - `@http.put`: modify this resource
+  - `@http.delete`: delete this resource
+5. Add unit tests in `tests/test_client.py`
