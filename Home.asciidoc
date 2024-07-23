@@ -32,14 +32,14 @@ rye fmt
 
 [source,shell]
 ----
-rye run pdoc -p 7777 --no-browser --docformat numpy chris
+rye run pdoc -p 7777 --no-browser --docformat numpy aiochris
 ----
 
 However it can be buggy, so alternatively build the documentation and use `http.server`:
 
 [source,shell]
 ----
-rye run pdoc -o /tmp/pdoc --docformat numpy chris && rye run python -m http.server -d /tmp/pdoc 7777
+rye run pdoc -o /tmp/pdoc --docformat numpy aiochris && rye run python -m http.server -d /tmp/pdoc 7777
 ----
 
 === Contributing Guidelines
